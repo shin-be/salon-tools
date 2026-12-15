@@ -280,8 +280,9 @@ footer{
 @media (max-width:480px){.section{margin-top:48px}.hero-visual{margin-bottom:24px}.mini-card,.steps li{padding:20px}.tool-card{gap:12px}.tool-icon{width:44px;height:44px}}
 
 /* Scroll reveal animation (design-system ch.10) */
-html.js-reveal [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease;will-change:opacity,transform}
+html.js-reveal [data-reveal]{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform .9s cubic-bezier(.22,.61,.36,1);will-change:opacity,transform}
+html.js-reveal header[data-reveal]{transform:translateY(56px) scale(.985);transition-duration:1.05s}
 html.js-reveal [data-reveal].is-visible{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){
-  html.js-reveal [data-reveal]{opacity:1;transform:none;transition:none}
+  html.js-reveal [data-reveal],html.js-reveal header[data-reveal]{opacity:1;transform:none;transition:none}
 }
