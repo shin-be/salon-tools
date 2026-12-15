@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shin-be.github.io/salon-tools/sitemap.xml
