@@ -3,43 +3,29 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ネイルメニュー時給・利益計算 | 1人サロン利益改善キット</title>
 <meta name="description" content="1人ネイルサロン向け。メニュー価格・施術時間・材料費から1件あたり利益と時給換算を計算できる無料ツール。">
-<style>
-:root{--ivory:#faf6f1;--beige:#efe6dc;--rose:#c48a9a;--rose-d:#a96a7d;--ink:#4a3f3a;--muted:#8a7a72;--line:#e3d5cb}
-*{box-sizing:border-box}
-body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:var(--ivory);color:var(--ink);margin:0;padding:0;line-height:1.9;letter-spacing:.04em}
-main{max-width:720px;margin:auto;padding:56px 24px 72px}
-.eyebrow{font-family:Georgia,serif;letter-spacing:.35em;font-size:.72rem;color:var(--rose);text-transform:uppercase;text-align:center}
-h1{font-size:1.7rem;font-weight:500;text-align:center;line-height:1.6;margin:14px 0 8px}
-.lead{text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:40px}
-.rule{width:48px;height:1px;background:var(--rose);margin:22px auto}
-.card{display:block;background:#fffdfb;border:1px solid var(--line);border-radius:4px;padding:28px;margin:18px 0;color:var(--ink);text-decoration:none;transition:.25s}
-a.card:hover{border-color:var(--rose);transform:translateY(-2px);box-shadow:0 10px 28px rgba(169,106,125,.12)}
-.card b{color:var(--rose-d);font-size:1.08rem;font-weight:600}
-.card .en{font-family:Georgia,serif;letter-spacing:.25em;font-size:.68rem;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:6px}
-label{display:block;margin:20px 0 6px;font-size:.9rem;color:var(--muted)}
-input,select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;font-size:16px;color:var(--ink)}
-input:focus,select:focus{outline:none;border-color:var(--rose)}
-button{width:100%;margin-top:28px;padding:16px;border:0;border-radius:999px;background:var(--rose);color:#fff;font-size:1rem;letter-spacing:.15em;cursor:pointer;font-family:inherit}
-button:hover{background:var(--rose-d)}
-table{width:100%;border-collapse:collapse;margin-top:18px;font-size:.92rem}
-th,td{border-bottom:1px solid var(--line);padding:10px 4px;text-align:right}
-th:first-child,td:first-child{text-align:left}
-small{color:var(--muted)}a{color:var(--rose-d)}
-.result{background:var(--beige);border-radius:4px;padding:20px;margin-top:20px}
-footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:48px;letter-spacing:.2em}
-</style></head><body><main>
+<link rel="stylesheet" href="../style.css"></head><body><main>
+<p class="eyebrow">Menu Profit</p>
 <h1>ネイルメニュー時給・利益計算</h1>
-<p>そのメニュー、時給いくらですか？価格・施術時間・材料費から、1件あたり利益と時給換算を出します。</p>
-<label>メニュー価格（円）</label><input id="price" type="number" min="0" placeholder="例: 6500">
-<label>施術時間（分、準備・片付け込み）</label><input id="mins" type="number" min="1" placeholder="例: 120">
-<label>材料費（円）</label><input id="mat" type="number" min="0" placeholder="例: 600">
-<label>決済・予約手数料率（%）</label><input id="fee" type="number" min="0" step="0.1" value="3">
-<label>月間固定費（家賃・光熱費など、円）</label><input id="fixed" type="number" min="0" placeholder="例: 80000">
-<label>月の施術件数</label><input id="count" type="number" min="1" placeholder="例: 60">
+<div class="rule"></div>
+<p class="lead">そのメニュー、時給いくらですか？価格・施術時間・材料費から、1件あたり利益と時給換算を出します。</p>
+<ul class="assurance"><li>無料で使える</li><li>登録不要</li><li>入力は送信されない</li></ul>
+
+<label class="field" for="price">メニュー価格（円）</label><input id="price" type="number" inputmode="numeric" min="0" placeholder="例: 6500">
+<label class="field" for="mins">施術時間（分、準備・片付け込み）</label><input id="mins" type="number" inputmode="numeric" min="1" placeholder="例: 120">
+<label class="field" for="mat">材料費（円）</label><input id="mat" type="number" inputmode="numeric" min="0" placeholder="例: 600">
+<label class="field" for="fee">決済・予約手数料率（%）</label><input id="fee" type="number" inputmode="decimal" min="0" step="0.1" value="3">
+<label class="field" for="fixed">月間固定費（家賃・光熱費など、円）</label><input id="fixed" type="number" inputmode="numeric" min="0" placeholder="例: 80000">
+<label class="field" for="count">月の施術件数</label><input id="count" type="number" inputmode="numeric" min="1" placeholder="例: 60">
 <button onclick="calc()">計算する</button>
+<span class="cta-note">無料・登録不要／入力は送信されません</span>
 <div id="out"></div>
+<div class="cta-block"><a class="cta" href="../#checklist">無料チェックリストで弱い分野を確認する</a><span class="cta-note">無料・登録不要／入力は送信されません</span></div>
+
 <p><small>※結果は目安です。売上や集客を保証するものではありません。入力値はブラウザ内だけで計算され、送信されません。</small></p>
-<p style="margin-top:20px"><a href="../price-increase-simulator/">次に確認：値上げしたら客数が何%減っても大丈夫？</a><br><a href="../">無料ツール一覧へ戻る</a></p><p style="margin-top:16px"><a href="../#checklist">無料チェックリスト「利益・リピート改善30項目」を見る</a></p></main><script>
+<nav class="next-links"><a href="../price-increase-simulator/">次に確認：値上げしたら客数が何%減っても大丈夫？</a><a href="../">無料ツール一覧へ戻る</a></nav>
+<div class="cta-block"><a class="cta" href="../#checklist">無料チェックリストで弱い分野を確認する</a><span class="cta-note">無料・登録不要／入力は送信されません</span></div>
+<footer>Hitori Nail Keiei</footer>
+</main><script>
 function calc(){
  const p=+document.getElementById('price').value,m=+document.getElementById('mins').value,
  mat=+document.getElementById('mat').value,f=+document.getElementById('fee').value/100,
@@ -47,13 +33,15 @@ function calc(){
  out=document.getElementById('out');
  if(!p||!m){out.innerHTML='<p>価格と施術時間を入力してください。</p>';return;}
  const gross=p*(1-f)-mat, hourly=gross/(m/60);
- let html='<div class="card">1件あたり利益（固定費配賦前）: <strong>'+Math.round(gross).toLocaleString()+'円</strong><br>'
- +'時給換算: <strong class="'+(hourly<1500?'warn':'')+'">'+Math.round(hourly).toLocaleString()+'円/時間</strong></div>';
+ let html='<div class="result"><p class="result-label">時給換算（固定費配賦前）</p>'
+ +'<p class="big'+(hourly<1500?' warn':'')+'">'+Math.round(hourly).toLocaleString()+'<span class="unit">円/時間</span></p>'
+ +'<p class="interpret">1件あたり利益（固定費配賦前）は <strong>'+Math.round(gross).toLocaleString()+'円</strong> です。'
+ +(hourly<1500?'時給換算が1,500円を下回っています。価格・施術時間・材料費の見直し候補です。':'')+'</p></div>';
  if(fx>0&&ct>0){
    const alloc=fx/ct, net=gross-alloc, netH=net/(m/60);
-   html+='<div class="card">固定費配賦後: 1件あたり <strong class="'+(net<=0?'warn':'')+'">'+Math.round(net).toLocaleString()+'円</strong>'
-   +'（時給換算 '+Math.round(netH).toLocaleString()+'円）<br>'
-   +'<small>月の利益目安: '+Math.round(net*ct).toLocaleString()+'円。時給換算が目標を下回るメニューは、価格・施術時間・材料費の見直し候補です。</small></div>';
+   html+='<div class="result"><p class="result-label">固定費配賦後・1件あたり利益</p>'
+   +'<p class="big'+(net<=0?' warn':'')+'">'+Math.round(net).toLocaleString()+'<span class="unit">円</span></p>'
+   +'<p class="interpret">時給換算は '+Math.round(netH).toLocaleString()+'円、月の利益目安は '+Math.round(net*ct).toLocaleString()+'円です。時給換算が目標を下回るメニューは、価格・施術時間・材料費の見直し候補です。</p></div>';
  }
  out.innerHTML=html;
 }
