@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>無料チェックリスト「利益・リピート改善30項目」| ひとりネイル経営</title>
+<meta name="description" content="1人ネイルサロン向け無料チェックリスト。価格設定・材料費・空き枠・リピートなど7分野30項目を自己診断し、弱い分野と次に使う無料ツールが分かります。登録不要、入力値は送信されません。">
+<style>
+:root{--ivory:#faf6f1;--beige:#efe6dc;--rose:#c48a9a;--rose-d:#a96a7d;--ink:#4a3f3a;--muted:#8a7a72;--line:#e3d5cb}
+*{box-sizing:border-box}
+body{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;background:var(--ivory);color:var(--ink);margin:0;padding:0;line-height:1.9;letter-spacing:.04em}
+main{max-width:720px;margin:auto;padding:56px 24px 72px}
+.eyebrow{font-family:Georgia,serif;letter-spacing:.35em;font-size:.72rem;color:var(--rose);text-transform:uppercase;text-align:center}
+h1{font-size:1.6rem;font-weight:500;text-align:center;line-height:1.6;margin:14px 0 8px}
+.lead{text-align:center;color:var(--muted);font-size:.95rem;margin-bottom:32px}
+.rule{width:48px;height:1px;background:var(--rose);margin:22px auto}
+.card{display:block;background:#fffdfb;border:1px solid var(--line);border-radius:4px;padding:28px;margin:18px 0;color:var(--ink);text-decoration:none}
+.card b{color:var(--rose-d);font-size:1.08rem;font-weight:600}
+.card .en{font-family:Georgia,serif;letter-spacing:.25em;font-size:.68rem;color:var(--muted);text-transform:uppercase;display:block;margin-bottom:6px}
+h2{font-size:1.1rem;font-weight:600;color:var(--rose-d);margin:36px 0 4px}
+.item{border-bottom:1px solid var(--line);padding:14px 0}
+.item p{margin:0 0 8px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts label{border:1px solid var(--line);border-radius:999px;padding:4px 16px;font-size:.88rem;cursor:pointer;background:#fff}
+.opts input{accent-color:var(--rose-d);margin-right:6px}
+button{width:100%;margin-top:32px;padding:16px;border:0;border-radius:999px;background:var(--rose);color:#fff;font-size:1rem;letter-spacing:.15em;cursor:pointer;font-family:inherit}
+button:hover{background:var(--rose-d)}
+.result{background:var(--beige);border-radius:4px;padding:24px;margin-top:24px;display:none}
+.result table{width:100%;border-collapse:collapse}
+.result td{border-bottom:1px solid var(--line);padding:6px 4px}
+.result td:last-child{text-align:right}
+small{color:var(--muted)}a{color:var(--rose-d)}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:48px;letter-spacing:.2em}
+</style></head><body><main>
+<p class="eyebrow">Free Checklist</p>
+<h1>利益・リピート改善<br>チェックリスト30項目</h1>
+<div class="rule"></div>
+<p class="lead">7分野30項目を「できている／一部／できていない」で自己診断できます。<br>登録不要で、入力値はブラウザ内だけで処理され、送信されません。</p>
+<div id="list"></div>
+<button type="button" onclick="score()">診断結果を見る</button>
+<div class="result" id="result"></div>
+<section class="card"><span class="en">By Email</span><b>チェックリストと改善ヒントをメールで受け取る</b>
+<p>診断結果の見方と、分野別の改善ヒントをメールでお送りします。受け取りたい方は、下のリンクから件名そのままで送信してください（本文は空で大丈夫です）。案内が不要な場合はいつでも停止できます。</p>
+<p><a href="mailto:hitori.nail.keiei@outlook.jp?subject=%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%E5%8F%97%E3%81%91%E5%8F%96%E3%82%8A%E5%B8%8C%E6%9C%9B">メールで受け取る（hitori.nail.keiei@outlook.jp 宛）</a></p></section>
+<p><small>※自己診断の目安です。売上や集客を保証するものではありません。</small></p>
+<p><a href="../">無料ツール一覧へ戻る</a></p>
+<footer>HITORI NAIL KEIEI</footer>
+</main>
+<script>
+var FIELDS=[
+{name:"価格設定",tool:"../menu-profit-calculator/",toolName:"メニュー時給・利益計算",items:[
+"主力メニューの時給換算（利益÷施術時間）を把握している",
+"価格を決めるとき、材料費と手数料を差し引いて考えている",
+"値上げしたら客数が何%減っても利益を維持できるか計算したことがある",
+"長時間メニューほど時給が下がっていないか確認している",
+"価格改定の告知文の下書きを用意している"]},
+{name:"材料費",tool:"../menu-profit-calculator/",toolName:"メニュー時給・利益計算",items:[
+"1件あたりの材料費をメニュー別に把握している",
+"材料の仕入れ先・単価を定期的に見直している",
+"使い切れない材料の在庫を把握している",
+"パーツ・ストーンなど追加料金の基準が決まっている",
+"材料費が価格の何%か把握している"]},
+{name:"空き枠",tool:"../repeat-message-generator/",toolName:"リピート案内文ジェネレーター",items:[
+"空き枠が出たときの告知文の型を持っている",
+"キャンセル待ちの案内方法が決まっている",
+"直前キャンセル枠を埋める連絡先リストがある",
+"空き時間にできる作業（発信・事務）が決まっている",
+"月ごとの稼働率を把握している"]},
+{name:"リピート",tool:"../repeat-message-generator/",toolName:"リピート案内文ジェネレーター",items:[
+"次回来店の目安時期を施術後にお伝えしている",
+"来店周期が空いたお客様への案内文の型がある",
+"リピート率（再来店の割合）を把握している",
+"お客様の好み・前回デザインを記録している",
+"紹介や口コミをお願いするタイミングが決まっている"]},
+{name:"キャンセル対策",tool:"../repeat-message-generator/",toolName:"リピート案内文ジェネレーター",items:[
+"キャンセルポリシーを予約時に明示している",
+"当日キャンセルの扱い（料金・次回予約条件）が決まっている",
+"リマインド連絡を送っている"]},
+{name:"SNS・口コミ",tool:"../",toolName:"無料ツール一覧",items:[
+"投稿の型（デザイン／空き枠／お知らせ）が決まっている",
+"プロフィールに予約方法と価格帯が書いてある",
+"口コミへの返信をしている",
+"投稿から予約につながった件数を把握している"]},
+{name:"次回予約・店販",tool:"../repeat-message-generator/",toolName:"リピート案内文ジェネレーター",items:[
+"会計時に次回予約の声かけをしている",
+"次回予約の特典や優先枠の仕組みがある",
+"店販品（ケア用品など）の案内基準が決まっている"]}
+];
+var list=document.getElementById('list'),n=0;
+FIELDS.forEach(function(f,fi){
+  var h=document.createElement('h2');h.textContent=f.name+"（"+f.items.length+"項目）";list.appendChild(h);
+  f.items.forEach(function(it){
+    n++;
+    var d=document.createElement('div');d.className='item';
+    d.innerHTML='<p>'+n+'. '+it+'</p><div class="opts">'
+      +'<label><input type="radio" name="q'+n+'" value="2">できている</label>'
+      +'<label><input type="radio" name="q'+n+'" value="1">一部</label>'
+      +'<label><input type="radio" name="q'+n+'" value="0">できていない</label></div>';
+    list.appendChild(d);
+  });
+});
+function score(){
+  var idx=0,rows='',weak=null,total=0,max=0,answered=0;
+  FIELDS.forEach(function(f){
+    var s=0,m=f.items.length*2;
+    f.items.forEach(function(){idx++;var r=document.querySelector('input[name=q'+idx+']:checked');if(r){s+=+r.value;answered++;}});
+    total+=s;max+=m;
+    var pct=Math.round(s/m*100);
+    rows+='<tr><td>'+f.name+'</td><td>'+s+' / '+m+'（'+pct+'%）</td></tr>';
+    if(!weak||pct<weak.pct)weak={f:f,pct:pct};
+  });
+  var el=document.getElementById('result');
+  el.style.display='block';
+  el.innerHTML='<b>診断結果</b><p>回答 '+answered+' / 30項目、合計 '+total+' / '+max+' 点</p>'
+    +'<table>'+rows+'</table>'
+    +'<p>いちばん伸びしろがあるのは「'+weak.f.name+'」（'+weak.pct+'%）です。まずは無料ツール「<a href="'+weak.f.tool+'">'+weak.f.toolName+'</a>」で数字を確認してみてください。</p>'
+    +'<p><small>※未回答の項目は0点として計算しています。結果は自己診断の目安です。</small></p>';
+  el.scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body></html>
