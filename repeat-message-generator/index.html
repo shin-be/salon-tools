@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>リピート案内文ジェネレーター | 1人サロン利益改善キット</title>
+<meta name="description" content="1人ネイルサロン向け。次回来店案内・空き枠告知・値上げ告知の文章をその場で作れる無料ツール。">
+<style>
+body{font-family:sans-serif;background:#fdf4f7;color:#333;margin:0;padding:20px;line-height:1.6}
+main{max-width:640px;margin:auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 2px 12px #0001}
+h1{font-size:1.35rem}label{display:block;margin:14px 0 4px;font-weight:bold}
+input,select{width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;box-sizing:border-box}
+button{width:100%;margin-top:20px;padding:14px;border:0;border-radius:10px;background:#c65d8a;color:#fff;font-size:1rem;font-weight:bold}
+.card{border:1px solid #f2d3e0;border-radius:12px;padding:14px;margin-top:12px;background:#fff7fa;white-space:pre-wrap}
+small{color:#777}
+</style></head><body><main>
+<h1>リピート案内文ジェネレーター</h1>
+<p>次回来店案内・空き枠告知・値上げ告知の文章を、入力に合わせて作ります。</p>
+<label>サロン名</label><input id="salon" placeholder="例: nail salon Lumi">
+<label>案内の種類</label><select id="type">
+<option value="repeat">次回来店のご案内</option>
+<option value="slot">空き枠のお知らせ</option>
+<option value="price">価格改定のお知らせ</option></select>
+<label>補足（日時・新価格など）</label><input id="note" placeholder="例: 12/20(土)14:00〜 / 1月より＋500円">
+<button onclick="gen()">文章を作る</button>
+<div id="out"></div>
+<p><small>※生成文は下書きです。送信前に内容をご確認ください。入力値はブラウザ内だけで処理され、送信されません。</small></p>
+</main><script>
+function gen(){
+ const s=document.getElementById('salon').value||'当サロン',
+ t=document.getElementById('type').value,n=document.getElementById('note').value,
+ out=document.getElementById('out'); let text='';
+ if(t==='repeat')text='いつも'+s+'をご利用いただきありがとうございます。\n前回の施術からそろそろお付け替えの時期です。爪の状態をきれいに保つため、3〜4週間でのご来店がおすすめです。\n'+(n?'ご希望の日時があればお知らせください（'+n+'）。':'ご希望の日時があればお知らせください。')+'\nまたお会いできるのを楽しみにしています。';
+ if(t==='slot')text='【空き枠のお知らせ】\n'+s+'です。'+(n?n+'に空きが出ました。':'直近で空き枠が出ました。')+'\nご希望の方はこのメッセージへご返信ください。先着順でのご案内となります。';
+ if(t==='price')text='【価格改定のお知らせ】\nいつも'+s+'をご利用いただきありがとうございます。\n材料費等の高騰に伴い、'+(n?n:'一部メニューの価格を改定')+'させていただくことになりました。\nより良い施術と空間をご提供できるよう努めてまいりますので、ご理解いただけますと幸いです。';
+ out.innerHTML='<div class="card">'+text+'</div><p><small>コピーしてLINEやInstagramのメッセージに貼ってお使いください。</small></p>';
+}
+</script></body></html>
