@@ -246,3 +246,35 @@ footer{
   }
   a.card:hover,button:hover,.cta:hover,.cta-sub:hover{transform:none}
 }
+
+/* ---------- トップページ: ヒーローとセクション（Wix試作の良さを一般化して反映） ---------- */
+.hero{text-align:center}
+.hero-visual{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 32px;box-shadow:var(--shadow);background:var(--beige)}
+.hero-visual svg{display:block;width:100%;height:auto}
+.hero h1{font-size:clamp(30px,7vw,44px)}
+.section{margin-top:64px}
+.section-head{text-align:center;margin:0 0 24px}
+.section-label{font-family:Georgia,"Times New Roman",serif;font-size:11px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:var(--accent-dark);display:block;margin-bottom:8px}
+.section-head h2{margin:0 0 12px}
+.section-lead{color:var(--muted);font-size:15px;line-height:1.9;margin:0 auto;max-width:560px}
+.problem-grid{display:grid;gap:16px}
+.mini-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px}
+.mini-card .num,.steps .num{font-family:Georgia,"Times New Roman",serif;font-size:12px;letter-spacing:.24em;color:var(--accent-dark);display:block;margin-bottom:8px}
+.mini-card h3,.steps h3{font-size:17px;font-weight:600;margin:0 0 8px;color:var(--ink)}
+.mini-card p,.steps p{margin:0;color:var(--muted);font-size:15px}
+.tool-card{display:flex;gap:16px;align-items:flex-start}
+.tool-icon{flex:none;width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:var(--beige);display:flex;align-items:center;justify-content:center}
+.tool-icon svg{width:24px;height:24px;fill:none;stroke:var(--accent-dark);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tool-body{display:block}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps li{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px}
+.steps .num{margin-top:4px}
+.faq{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:0 24px;margin:0 0 12px}
+.faq summary{min-height:52px;display:flex;align-items:center;cursor:pointer;font-weight:600;padding:12px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--accent-dark);font-family:var(--sans);font-size:20px}
+.faq[open] summary::after{content:"−"}
+.faq p{color:var(--muted);font-size:15px;margin:0 0 20px}
+.final-cta{margin-top:48px}
+@media (min-width:640px){.problem-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:480px){.section{margin-top:48px}.hero-visual{margin-bottom:24px}.mini-card,.steps li{padding:20px}.tool-card{gap:12px}.tool-icon{width:44px;height:44px}}
