@@ -15,7 +15,7 @@
       var p = el.parentElement;
       var i = counts.get(p) || 0;
       counts.set(p, i + 1);
-      if (i > 0) el.style.transitionDelay = Math.min(i, 4) * 120 + 'ms';
+      if (i > 0) el.style.transitionDelay = Math.min(i, 4) * 160 + 'ms';
     });
     function show(el) { el.classList.add('is-visible'); }
     if (!('IntersectionObserver' in window)) { els.forEach(show); return; }
