@@ -31,7 +31,7 @@
 <label class="field" for="fee">決済・予約手数料率（%）</label><input id="fee" type="number" inputmode="decimal" min="0" step="0.1" value="3">
 <label class="field" for="fixed">月間固定費（家賃・光熱費など、円）</label><input id="fixed" type="number" inputmode="numeric" min="0" placeholder="例: 80000">
 <label class="field" for="count">月の施術件数</label><input id="count" type="number" inputmode="numeric" min="1" placeholder="例: 60">
-<button onclick="calc()">計算する</button>
+<button onclick="calc();trackEvent('tool_use')">計算する</button>
 <span class="cta-note">無料・登録不要／入力は送信されません</span>
 <div id="out"></div>
 <div class="cta-block"><a class="cta" href="../#checklist">無料チェックリストで弱い分野を確認する</a><span class="cta-note">無料・登録不要／入力は送信されません</span></div>
@@ -61,4 +61,5 @@ function calc(){
  out.innerHTML=html;
 }
 </script><script src="../reveal.js" defer></script><p class="privacy-note" style="font-size:12px;color:var(--muted,#6E655C);text-align:center;padding:16px 20px;">アクセス解析にGoogle Analyticsを使用しています。ツールへの入力値は送信されません。</p>
+<script src="../events.js" defer></script>
 </body></html>

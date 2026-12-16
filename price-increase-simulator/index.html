@@ -28,7 +28,7 @@
 <label class="field" for="price">現在の平均単価（円）</label><input id="price" type="number" inputmode="numeric" min="0" placeholder="例: 6500">
 <label class="field" for="var">1件あたり変動費（材料費など、円）</label><input id="var" type="number" inputmode="numeric" min="0" placeholder="例: 600">
 <label class="field" for="count">月の客数</label><input id="count" type="number" inputmode="numeric" min="1" placeholder="例: 60">
-<button onclick="calc()">シミュレーションする</button>
+<button onclick="calc();trackEvent('tool_use')">シミュレーションする</button>
 <span class="cta-note">無料・登録不要／入力は送信されません</span>
 <div id="out"></div>
 <div class="cta-block"><a class="cta" href="../#checklist">無料チェックリストで弱い分野を確認する</a><span class="cta-note">無料・登録不要／入力は送信されません</span></div>
@@ -55,4 +55,5 @@ function calc(){
  +'<p><small>値上げ幅が大きいほど、客数が減っても利益を維持しやすくなります。告知文と合わせて計画するのがおすすめです。</small></p>';
 }
 </script><script src="../reveal.js" defer></script><p class="privacy-note" style="font-size:12px;color:var(--muted,#6E655C);text-align:center;padding:16px 20px;">アクセス解析にGoogle Analyticsを使用しています。ツールへの入力値は送信されません。</p>
+<script src="../events.js" defer></script>
 </body></html>

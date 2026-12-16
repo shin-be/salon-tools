@@ -25,7 +25,7 @@
 <p class="lead">7分野30項目を「できている／一部／できていない」で自己診断できます。<br>登録不要で、入力値はブラウザ内だけで処理され、送信されません。</p>
 <ul class="assurance"><li>無料で使える</li><li>登録不要</li><li>入力は送信されない</li></ul>
 <div id="list"></div>
-<button type="button" onclick="score()">診断結果を見る</button>
+<button type="button" onclick="score();trackEvent('checklist_complete')">診断結果を見る</button>
 <span class="cta-note">無料・登録不要／入力は送信されません</span>
 <div class="result" id="result"></div>
 <section class="card"><span class="en">By Email</span><b>チェックリストと改善ヒントをメールで受け取る</b>
@@ -110,4 +110,5 @@ function score(){
 }
 </script>
 <script src="../reveal.js" defer></script><p class="privacy-note" style="font-size:12px;color:var(--muted,#6E655C);text-align:center;padding:16px 20px;">アクセス解析にGoogle Analyticsを使用しています。ツールへの入力値は送信されません。</p>
+<script src="../events.js" defer></script>
 </body></html>

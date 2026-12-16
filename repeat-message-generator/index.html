@@ -31,7 +31,7 @@
 <option value="slot">空き枠のお知らせ</option>
 <option value="price">価格改定のお知らせ</option></select>
 <label class="field" for="note">補足（日時・新価格など）</label><input id="note" type="text" placeholder="例: 12/20(土)14:00〜 / 1月より＋500円">
-<button onclick="gen()">文章を作る</button>
+<button onclick="gen();trackEvent('tool_use')">文章を作る</button>
 <span class="cta-note">無料・登録不要／入力は送信されません</span>
 <div id="out"></div>
 <div class="cta-block"><a class="cta" href="../#checklist">無料チェックリストで弱い分野を確認する</a><span class="cta-note">無料・登録不要／入力は送信されません</span></div>
@@ -51,4 +51,5 @@ function gen(){
  out.innerHTML='<div class="result message">'+text+'</div><p><small>コピーしてLINEやInstagramのメッセージに貼ってお使いください。</small></p>';
 }
 </script><script src="../reveal.js" defer></script><p class="privacy-note" style="font-size:12px;color:var(--muted,#6E655C);text-align:center;padding:16px 20px;">アクセス解析にGoogle Analyticsを使用しています。ツールへの入力値は送信されません。</p>
+<script src="../events.js" defer></script>
 </body></html>
