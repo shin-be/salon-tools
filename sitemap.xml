@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/2000.9">
-<url><loc>https://shin-be.github.io/salon-tools/</loc></url>
-<url><loc>https://shin-be.github.io/salon-tools/menu-profit-calculator/</loc></url>
-<url><loc>https://shin-be.github.io/salon-tools/price-increase-simulator/</loc></url>
-<url><loc>https://shin-be.github.io/salon-tools/repeat-message-generator/</loc></url>
-<url><loc>https://shin-be.github.io/salon-tools/checklist/</loc></url>
-<url><loc>https://shin-be.github.io/salon-tools/guide/price-increase/</loc></url>
-<url><loc>https://shin-be.github.io/salon-tools/guide/price-notice/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://shin-be.github.io/salon-tools/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/checklist/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/menu-profit-calculator/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/price-increase-simulator/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/repeat-message-generator/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/guide/cancel-policy/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/guide/price-increase/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://shin-be.github.io/salon-tools/guide/price-notice/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>
