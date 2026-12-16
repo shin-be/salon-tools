@@ -1,5 +1,14 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9KDFK387XV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9KDFK387XV');
+</script>
+
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>リピート案内文ジェネレーター | 1人サロン利益改善キット</title>
 <meta name="description" content="1人ネイルサロン向け。次回来店案内・空き枠告知・値上げ告知の文章をその場で作れる無料ツール。">
@@ -41,4 +50,5 @@ function gen(){
  if(t==='price')text='【価格改定のお知らせ】\nいつも'+s+'をご利用いただきありがとうございます。\n材料費等の高騰に伴い、'+(n?n:'一部メニューの価格を改定')+'させていただくことになりました。\nより良い施術と空間をご提供できるよう努めてまいりますので、ご理解いただけますと幸いです。';
  out.innerHTML='<div class="result message">'+text+'</div><p><small>コピーしてLINEやInstagramのメッセージに貼ってお使いください。</small></p>';
 }
-</script><script src="../reveal.js" defer></script></body></html>
+</script><script src="../reveal.js" defer></script><p class="privacy-note" style="font-size:12px;color:var(--muted,#6E655C);text-align:center;padding:16px 20px;">アクセス解析にGoogle Analyticsを使用しています。ツールへの入力値は送信されません。</p>
+</body></html>
